@@ -1,0 +1,32 @@
+table {
+  width: 100%;
+  border-collapse: collapse; /* ensures single clean borders */
+  margin-top: 15px;
+  background-color: #fff;
+  border: 2px solid #333; /* outer border for the table */
+}
+
+th, td {
+  border: 1px solid #333; /* border around each cell */
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+th:hover {
+  background-color: #45a049;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #e6f7ff;
+}
